@@ -1,0 +1,13 @@
+h1{
+    /* Configuração das propriedades da borda de forma individual */
+    /* border-style: double solid dotted; */
+    border: solid;
+    border-color: deeppink cadetblue yellow;
+    border-width: 0.5rem;
+
+    /* Configuração de borda abreviada */
+    /* border: 10px solid rgb(255, 0, 106); */
+
+    /* Realizar arredodamento */
+    border-radius: 20px;
+}
